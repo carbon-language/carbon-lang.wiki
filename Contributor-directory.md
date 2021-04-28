@@ -8,7 +8,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 
 <!-- TEMPLATE (please link your GitHub ID to your profile here -- it should use the same user ID)
 <tr>
-  <td class=github-id><a href=/u/TODO>TODO</a></td>
+  <td class=github-id><a href=/TODO>TODO</a></td>
   <td class=preferred-names>TODO</td>
   <td class=pronoun><a href=https://pronoun.is/TODO>TODO</a></td>
   <td class=emails>TODO</td>
@@ -34,7 +34,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/austern>austern</a></td>
+  <td class=github-id><a href=/austern>austern</a></td>
   <td class=preferred-names>Matt</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
   <td class=emails>austern@google.com, austern@gmail.com</td>
@@ -42,7 +42,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/brycelelbach>brycelelbach</a></td>
+  <td class=github-id><a href=/brycelelbach>brycelelbach</a></td>
   <td class=preferred-names>Bryce</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
   <td class=emails>brycelelbach@gmail.com</td>
@@ -58,7 +58,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/codereport>codereport</a></td>
+  <td class=github-id><a href=/codereport>codereport</a></td>
   <td class=preferred-names>Conor</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
   <td class=emails>conorhoekstra@gmail.com, codereport@outlook.com</td>
@@ -66,7 +66,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/dhollman>dhollman</a></td>
+  <td class=github-id><a href=/dhollman>dhollman</a></td>
   <td class=preferred-names>Daisy, Daisy Hollman</td>
   <td class=pronoun><a href=https://pronoun.is/she>she</a></td>
   <td class=emails>dshollm@sandia.gov</td>
@@ -74,7 +74,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/fowles>fowles</a></td>
+  <td class=github-id><a href=/fowles>fowles</a></td>
   <td class=preferred-names>Matt</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
   <td class=emails>matt.fowles@gmail.com, kfm@google.com</td>
@@ -82,7 +82,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/geoffromer>geoffromer</a></td>
+  <td class=github-id><a href=/geoffromer>geoffromer</a></td>
   <td class=preferred-names>Geoff, Geoffrey, gromer</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
   <td class=emails>gromer@google.com, geoff.romer@gmail.com</td>
@@ -90,7 +90,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/gribozavr>gribozavr</a></td>
+  <td class=github-id><a href=/gribozavr>gribozavr</a></td>
   <td class=preferred-names>Dmitri, Dmitri Gribenko</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
   <td class=emails>gribozavr@gmail.com</td>
@@ -98,7 +98,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/je4d>je4d</a></td>
+  <td class=github-id><a href=/je4d>je4d</a></td>
   <td class=preferred-names>Jeff, Jeff Snyder</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
   <td class=emails></td>
@@ -106,7 +106,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=jfbastien><a href=/u/jfbastien>jfbastien</a></td>
+  <td class=jfbastien><a href=/jfbastien>jfbastien</a></td>
   <td class=preferred-names>JF</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
   <td class=emails>jfb@chromium.org</td>
@@ -114,7 +114,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/jonmeow>jonmeow</a></td>
+  <td class=github-id><a href=/jonmeow>jonmeow</a></td>
   <td class=preferred-names>Jon, Jon Perkins</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
   <td class=emails>jperkins@google.com</td>
@@ -122,7 +122,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/josh11b>josh11b</a></td>
+  <td class=github-id><a href=/josh11b>josh11b</a></td>
   <td class=preferred-names>Josh, Josh Levenberg</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
   <td class=emails>joshl@google.com</td>
@@ -130,7 +130,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/jsiek>jsiek</a></td>
+  <td class=github-id><a href=/jsiek>jsiek</a></td>
   <td class=preferred-names>Jeremy</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
   <td class=emails>jsiek@indiana.edu</td>
@@ -138,7 +138,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/mattgodbolt>mattgodbolt</a></td>
+  <td class=github-id><a href=/mattgodbolt>mattgodbolt</a></td>
   <td class=preferred-names>Matt, godbolt</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
   <td class=emails>matt@godbolt.org</td>
@@ -146,7 +146,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/noncombatant>noncombatant</a></td>
+  <td class=github-id><a href=/noncombatant>noncombatant</a></td>
   <td class=preferred-names>Chris</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
   <td class=emails>palmer@google.com</td>
@@ -154,7 +154,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/petrhosek>petrhosek</a></td>
+  <td class=github-id><a href=/petrhosek>petrhosek</a></td>
   <td class=preferred-names>Petr, Petr Hosek</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
   <td class=emails>phosek@google.com, petrhosek@gmail.com</td>
