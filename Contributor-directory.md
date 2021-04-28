@@ -1,4 +1,4 @@
-This is an opt-in directory of contributors, to help understand who we're talking with on the forums and Discord.
+This is an opt-in directory of contributors, to help understand who we're talking with here and on Discord.
 
 Please only add or edit _your_ contact information. If you see a mistake or gap in information for someone else, please let them know to make edit themselves, rather than modifying it yourself.
 
