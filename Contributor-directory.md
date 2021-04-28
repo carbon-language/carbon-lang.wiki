@@ -161,14 +161,6 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
   <td class=formal-name>Petr Hosek</td>
 </tr>
 
-<tr>
-  <td class=github-id><a href=/u/sidney13>sidney13</a></td>
-  <td class=preferred-names>Sidney</td>
-  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
-  <td class=emails>shummert@google.com</td>
-  <td class=formal-name></td>
-</tr>
-
 </table>
 
 <h1>Teams</h1>
