@@ -4,6 +4,8 @@ Please only add or edit _your_ contact information. If you see a mistake or gap 
 
 NOTE: This table should be lexicographically sorted by GitHub ID.
 
+@jonmeow
+
 <h1>Community members</h1>
 
 <!-- TEMPLATE (please link your GitHub ID to your profile here -- it should use the same user ID)
