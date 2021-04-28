@@ -163,27 +163,4 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 
 </table>
 
-<h1>Teams</h1>
-
-<table>
-<tr>
-  <th>Team name</th>
-  <th>Summary</th>
-</tr>
-
-<tr>
-  <td><a href=/g/core_team>Core team</a></td>
-  <td>Responsible for guiding the evolution of Carbon, and making decisions in the evolution process.</td>
-</tr>
-
-<tr>
-  <td><a href=/g/admins>Infra team</a></td>
-  <td>Responsible for maintaining Caron project infrastructure, such as this site. (not the toolchain)</td>
-</tr>
-
-<tr>
-  <td><a href=/g/review_managers>Review managers</a></td>
-  <td>Responsible for helping escort proposals through the evolution process.</td>
-</tr>
-
-</table>
+See also [GitHub teams](https://github.com/orgs/carbon-language/teams).
