@@ -177,6 +177,15 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
   <td class=formal-name>Richard Smith</td>
 </tr>
 
+<tr>
+  <td class=github-id><a href=/visheshdembla>visheshdembla</a></td>
+  <td class=preferred-names>Vishesh</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
+  <td class=emails>visheshdembla.1@gmail.com</td>
+  <td class=formal-name>Vishesh Dembla</td>
+</tr>
+
+
 </table>
 
 See also [GitHub teams](https://github.com/orgs/carbon-language/teams).
