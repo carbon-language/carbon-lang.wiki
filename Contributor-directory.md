@@ -123,10 +123,10 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 
 <tr>
   <td class=github-id><a href=/jonmeow>jonmeow</a></td>
-  <td class=preferred-names>Jon, Jon Perkins</td>
+  <td class=preferred-names>Jon, Jon Ross-Perkins</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
   <td class=emails>jperkins@google.com</td>
-  <td class=formal-name>Jonathan Perkins</td>
+  <td class=formal-name>Jonathan Ross-Perkins</td>
 </tr>
 
 <tr>
