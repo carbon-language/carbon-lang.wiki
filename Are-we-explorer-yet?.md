@@ -50,7 +50,7 @@ Note that explorer is not intended to become a complete implementation of carbon
     -   ❌ Floating point types
     -   ❌ Raw string literals
 -   ❌ Code organization
-    -   ❌ Mixins (#2069)
+    -   ❌ Mixins ([#2069](/carbon-language/carbon-lang/issues/2069))
     -   ❌ Imports
     -   ❌ Separate packages
     -   ❌ Modules
