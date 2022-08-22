@@ -1,0 +1,57 @@
+This wiki page attempts to answer the question "Are we explorer yet?". In other words, what gaps exist between the current state of the system and when we can say with confidence that explorer is "done" at a reasonable level.
+
+Note that explorer is not intended to become a complete implementation of carbon. Items that are specifically out of scope for this AreWeYet are C++ interop (likely never a target for explorer), metaprogramming, parallel programming, and coroutines. The last three are likely substantial enough to merit their own AreWeYet pages.
+
+-   ❌ Structured programming
+    -   ✅ While loops
+    -   ✅ Variable declarations
+    -   ❌ Variable initialization tracking
+    -   ❌ Returned var
+    -   ❌ Variadics
+-   ❌ User defined types
+    -   ✅ structs
+    -   ✅ classes
+    -   ❌ choice
+-   ✅ Alias system
+-   ❌ OO programming
+    -   ❌ Inheritance
+    -   ❌ Parameterized class methods w/ inheritance
+    -   ❌ Destructors
+    -   ✅ Methods
+    -   ✅ Static functions / Class functions
+-   ❌ Generic programming
+    -   ✅ Generic classes
+    -   ❌ Generic methods
+    -   ✅ Generic functions
+    -   ✅ Interfaces
+    -   ✅ Generic Interfaces
+    -   ✅ Impls
+    -   ✅ Generic Impls
+    -   ❌ Impl specialization
+    -   ❌ Templates
+-   ❌ Operator overloading
+    -   ✅ ==
+    -   ❌ /=
+    -   ❌ Other operators
+    -   ❌ Constraints
+    -   ✅ Implicit “as”
+-   ❌ Error handling
+-   ✅ Prelude
+    -   ✅ Print function
+-   ❌ Types
+    -   ✅ i32
+    -   ❌ Other integral types
+    -   ❌ Integral types as library types instead of native
+    -   ✅ Tuples
+    -   ✅ Pointer
+    -   ✅ Functions
+    -   ✅ Bool
+    -   ✅ String
+    -   ❌ Floating point types
+    -   ❌ Raw string literals
+-   ❌ Code organization
+    -   ❌ Mixins
+    -   ❌ Imports
+    -   ❌ Separate packages
+    -   ❌ Modules
+    -   ❌ Namespaces
