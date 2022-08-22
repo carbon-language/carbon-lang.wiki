@@ -50,6 +50,14 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/camio>camio</a></td>
+  <td class=preferred-names>David, David Sankel</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
+  <td class=emails>dsankel@adobe.com, camior@gmail.com</td>
+  <td class=formal-name>David Sankel</td>
+</tr>
+
+<tr>
   <td class=github-id><a href=/u/chandlerc>chandlerc</a></td>
   <td class=preferred-names>Chandler, Chandler Carruth</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
