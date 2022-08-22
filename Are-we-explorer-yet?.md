@@ -5,6 +5,7 @@ Note that explorer is not intended to become a complete implementation of carbon
 -   ❌ Structured programming
     -   ✅ While loops
     -   ✅ Variable declarations
+    -   ❌ For loops ([#1592](/carbon-language/carbon-lang/issues/1592))
     -   ❌ Variable initialization tracking
     -   ❌ Returned var
     -   ❌ Variadics
@@ -14,7 +15,7 @@ Note that explorer is not intended to become a complete implementation of carbon
     -   ❌ choice
 -   ✅ Alias system
 -   ❌ OO programming
-    -   ❌ Inheritance
+    -   ❌ Inheritance ([#1881](/carbon-language/carbon-lang/issues/1881))
     -   ❌ Parameterized class methods w/ inheritance
     -   ❌ Destructors
     -   ✅ Methods
@@ -32,7 +33,7 @@ Note that explorer is not intended to become a complete implementation of carbon
 -   ❌ Operator overloading
     -   ✅ ==
     -   ❌ /=
-    -   ❌ Other operators
+    -   ❌ Other operators ([#1549](/carbon-language/carbon-lang/issues/1549))
     -   ❌ Constraints
     -   ✅ Implicit “as”
 -   ❌ Error handling
@@ -40,18 +41,18 @@ Note that explorer is not intended to become a complete implementation of carbon
     -   ✅ Print function
 -   ❌ Types
     -   ✅ i32
-    -   ❌ Other integral types
+    -   ❌ Other integral types ([#767](/carbon-language/carbon-lang/issues/767))
     -   ❌ Integral types as library types instead of native
     -   ✅ Tuples
     -   ✅ Pointer
     -   ✅ Functions
     -   ✅ Bool
     -   ✅ String
-    -   ❌ Floating point types
+    -   ❌ Floating point types ([#767](/carbon-language/carbon-lang/issues/767))
     -   ❌ Raw string literals
 -   ❌ Code organization
     -   ❌ Mixins ([#2069](/carbon-language/carbon-lang/issues/2069))
     -   ❌ Imports
-    -   ❌ Separate packages
+    -   ❌ Separate packages ([#742](/carbon-language/carbon-lang/issues/742))
     -   ❌ Modules
-    -   ❌ Namespaces
+    -   ❌ Namespaces ([#743](/carbon-language/carbon-lang/issues/743))
