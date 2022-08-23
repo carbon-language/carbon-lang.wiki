@@ -6,8 +6,8 @@ Note that explorer is not intended to become a complete implementation of carbon
     -   ✅ While loops
     -   ✅ Variable declarations
     -   ❌ For loops ([#1592](/carbon-language/carbon-lang/issues/1592))
-    -   ❌ Variable initialization tracking
-    -   ❌ Returned var
+    -   ✅ Variable initialization tracking
+    -   ✅ Returned var
     -   ❌ Variadics
 -   ❌ User defined types
     -   ✅ structs
