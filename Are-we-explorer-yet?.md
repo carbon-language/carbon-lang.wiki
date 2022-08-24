@@ -13,6 +13,8 @@ Note that explorer is not intended to become a complete implementation of carbon
     -   ✅ structs
     -   ✅ classes
     -   ❌ choice
+        -  Need answer on [#1452: Named parameters in choice types](https://github.com/carbon-language/carbon-lang/issues/1452)
+        -  [#2097: don't require empty `()`](https://github.com/carbon-language/carbon-lang/issues/2097)
 -   ✅ Alias system
 -   ❌ OO programming
     -   ❌ Inheritance ([#1881](https://github.com/carbon-language/carbon-lang/issues/1881))
