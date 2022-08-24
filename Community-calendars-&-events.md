@@ -8,4 +8,4 @@ Specific events:
 * Several "open discussion" slots throughout the week at different times -- we're happy to add more of these at different times, especially for different timezones as there is interest
   * Monday at 4pm Pacific US, 7pm Eastern US
   * Tuesday at 10am Pacific US, 1pm Eastern US, 6pm London, 7pm CET
-  * Thursday at 12pm Pacific Us, 3pm Eastern US, 8pm London, 9pm CET
+  * Thursday at 1pm Pacific Us, 4pm Eastern US, 9pm London, 10pm CET
