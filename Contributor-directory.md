@@ -1,6 +1,6 @@
 This is an opt-in directory of contributors, to help understand who we're talking with here and on Discord.
 
-Please only add or edit _your_ contact information. If you see a mistake or gap in information for someone else, please let them know to make edit themselves, rather than modifying it yourself.
+Please only add or edit _your_ contact information. If you see a mistake or gap in information for someone else, please let them know to make an edit themselves, rather than modifying it yourself.
 
 NOTE: This table should be lexicographically sorted by GitHub ID.
 
@@ -151,6 +151,14 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
   <td class=emails>jsiek@indiana.edu</td>
   <td class=formal-name>Professor Jeremy Graham Siek</td>
+</tr>
+
+<tr>
+  <td class=github-id><a href=/kategregory>kategregory</a></td>
+  <td class=preferred-names>Kate</td>
+  <td class=pronoun><a href=https://pronoun.is/she>she</a></td>
+  <td class=emails>kate@gregcons.com</td>
+  <td class=formal-name>Kate Gregory</td>
 </tr>
 
 <tr>
