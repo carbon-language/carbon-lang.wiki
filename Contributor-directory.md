@@ -74,6 +74,15 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/DarshalShetty>DarshalShetty</a></td>
+  <td class=preferred-names>Darshal</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
+  <td class=emails>darshalcs@gmail.com</td>
+  <td class=formal-name>Darshal C. Shetty</td>
+</tr>
+
+
+<tr>
   <td class=github-id><a href=/dhollman>dhollman</a></td>
   <td class=preferred-names>Daisy, Daisy Hollman</td>
   <td class=pronoun><a href=https://pronoun.is/she>she</a></td>
