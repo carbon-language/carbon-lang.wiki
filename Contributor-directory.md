@@ -187,6 +187,14 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/paulfryzel>paulfryzel</a></td>
+  <td class=preferred-names>Paul, Paul Fryzel</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
+  <td class=emails>paul.fryzel@gmail.com</td>
+  <td class=formal-name>Paul Fryzel</td>
+</tr>
+
+<tr>
   <td class=github-id><a href=/petrhosek>petrhosek</a></td>
   <td class=preferred-names>Petr, Petr Hosek</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
