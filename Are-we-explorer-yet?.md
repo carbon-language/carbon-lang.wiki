@@ -3,12 +3,13 @@ This wiki page attempts to answer the question "Are we explorer yet?". In other 
 Note that explorer is not intended to become a complete implementation of carbon. Items that are specifically out of scope for this AreWeYet are C++ interop (likely never a target for explorer), metaprogramming, parallel programming, and coroutines. The last three are likely substantial enough to merit their own AreWeYet pages.
 
 -   ❌ Structured programming
-    -   ✅ While loops
-    -   ✅ Variable declarations
+    -   ❌ [Compound assignment](https://github.com/carbon-language/carbon-lang/tree/trunk/docs/design#assignment-statements)
     -   ❌ For loops ([#1592](https://github.com/carbon-language/carbon-lang/issues/1592))
-    -   ✅ Variable initialization tracking
     -   ✅ Returned var
+    -   ✅ Variable declarations
+    -   ✅ Variable initialization tracking
     -   ❌ Variadics
+    -   ✅ While loops
 -   ❌ User defined types
     -   ✅ structs
     -   ✅ classes
