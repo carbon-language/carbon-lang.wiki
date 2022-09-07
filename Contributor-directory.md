@@ -219,7 +219,13 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
   <td class=formal-name>Richard Smith</td>
 </tr>
 
-
+<tr>
+  <td class=github-id><a href=/ergawy>ergawy</a></td>
+  <td class=preferred-names>Kareem</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
+  <td class=emails>kareem.ergawy@gmail.com</td>
+  <td class=formal-name>Kareem Ergawy</td>
+</tr>
 
 </table>
 
