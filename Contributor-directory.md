@@ -131,6 +131,14 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/jamesjcode>JamesJCode</a></td>
+  <td class=preferred-names>James</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
+  <td class=emails></td>
+  <td class=formal-name>Dr. James Jackson</td>
+</tr>
+
+<tr>
   <td class=github-id><a href=/je4d>je4d</a></td>
   <td class=preferred-names>Jeff, Jeff Snyder</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
