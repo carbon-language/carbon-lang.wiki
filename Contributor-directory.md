@@ -91,6 +91,14 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/ergawy>ergawy</a></td>
+  <td class=preferred-names>Kareem</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
+  <td class=emails>kareem.ergawy@gmail.com</td>
+  <td class=formal-name>Kareem Ergawy</td>
+</tr>
+
+<tr>
   <td class=github-id><a href=/fowles>fowles</a></td>
   <td class=preferred-names>Matt</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
@@ -217,14 +225,6 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
   <td class=emails>richardsmith@google.com, richard@metafoo.co.uk</td>
   <td class=formal-name>Richard Smith</td>
-</tr>
-
-<tr>
-  <td class=github-id><a href=/ergawy>ergawy</a></td>
-  <td class=preferred-names>Kareem</td>
-  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
-  <td class=emails>kareem.ergawy@gmail.com</td>
-  <td class=formal-name>Kareem Ergawy</td>
 </tr>
 
 </table>
