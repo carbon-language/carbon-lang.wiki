@@ -235,6 +235,14 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
   <td class=formal-name>Richard Smith</td>
 </tr>
 
+<tr>
+  <td class=github-id><a href=/u/pmqtt>pmqtt</a></td>
+  <td class=preferred-names>Michael, pmqtt, cefour</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
+  <td class=emails>michael.burzan@outlook.de</td>
+  <td class=formal-name>Michael Burzan</td>
+</tr>
+
 </table>
 
 See also [GitHub teams](https://github.com/orgs/carbon-language/teams).
