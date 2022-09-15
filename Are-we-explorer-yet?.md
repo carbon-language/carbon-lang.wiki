@@ -35,7 +35,6 @@ Note that explorer is not intended to become a complete implementation of carbon
     -   ❌ Templates
 -   ❌ Operator overloading
     -   ✅ Many operators
-    -   ❌ != ([#1549](https://github.com/carbon-language/carbon-lang/issues/1549))
     -   ❌ Constraints
     -   ✅ Implicit “as”
     -   ❌ Extension interfaces using `default fn`
