@@ -203,6 +203,14 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/micttyl>micttyl</a></td>
+  <td class=preferred-names>Luke, mictty</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
+  <td class=emails>mictty@protonmail.com</td>
+  <td class=formal-name>-</td>
+</tr>
+
+<tr>
   <td class=github-id><a href=/noncombatant>noncombatant</a></td>
   <td class=preferred-names>Chris</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
