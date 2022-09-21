@@ -58,7 +58,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/celineausberlin>celineausberlin</a></td>
+  <td class=github-id><a href=/celineausberlin>celineausberlin</a></td>
   <td class=preferred-names>Céline, Céline Dedaj</td>
   <td class=pronoun><a href=https://pronoun.is/she>she</a>, <a href=https://pronoun.is/they>they</a></td>
   <td class=emails></td>
@@ -235,7 +235,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/pmqtt>pmqtt</a></td>
+  <td class=github-id><a href=/pmqtt>pmqtt</a></td>
   <td class=preferred-names>Michael, pmqtt, cefour</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
   <td class=emails>michael.burzan@outlook.de</td>
