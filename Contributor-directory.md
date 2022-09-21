@@ -66,7 +66,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/chandlerc>chandlerc</a></td>
+  <td class=github-id><a href=/chandlerc>chandlerc</a></td>
   <td class=preferred-names>Chandler, Chandler Carruth</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
   <td class=emails>chandlerc@google.com, chandlerc@gmail.com</td>
@@ -251,7 +251,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/u/zygoloid>zygoloid</a></td>
+  <td class=github-id><a href=/zygoloid>zygoloid</a></td>
   <td class=preferred-names>Richard, zygoloid</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
   <td class=emails>richardsmith@google.com, richard@metafoo.co.uk</td>
