@@ -243,6 +243,14 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/pixep>pixep</a></td>
+  <td class=preferred-names>Adrien</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
+  <td class=emails>adrien.leravat@gmail.com</td>
+  <td class=formal-name>Adrien Leravat</td>
+</tr>
+
+<tr>
   <td class=github-id><a href=/pmqtt>pmqtt</a></td>
   <td class=preferred-names>Michael, pmqtt, cefour</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
