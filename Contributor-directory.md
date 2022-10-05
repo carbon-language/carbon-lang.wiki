@@ -36,7 +36,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 <tr>
   <td class=github-id><a href=/acpoppe>acpoppe</a></td>
   <td class=preferred-names>Allison/Allie</td>
-  <td class=pronoun><a href=https://pronoun.is/she>she</a>, <a href=https://pronoun.is/they>they</a></td>
+  <td class=pronoun><a href=https://pronoun.is/she>she/her</a></td>
   <td class=emails>allisonpoppe89@gmail.com, allison@allisonpoppe.com</td>
   <td class=formal-name>Allison Poppe</td>
 </tr>
