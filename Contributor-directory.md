@@ -147,6 +147,15 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/inbal2l>inbal2l</a></td>
+  <td class=preferred-names>Inbal, Inbal Levi</td>
+  <td class=pronoun><a href=https://pronoun.is/she>she</a></td>
+  <td class=emails>sinbal2lextra@gmail.com</td>
+  <td class=formal-name>Inbal Levi</td>
+</tr>
+
+
+<tr>
   <td class=github-id><a href=/jamesjcode>JamesJCode</a></td>
   <td class=preferred-names>James</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
