@@ -223,8 +223,8 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
   <td class=github-id><a href=/micttyl>micttyl</a></td>
   <td class=preferred-names>Luke, mictty</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
-  <td class=emails>mictty@protonmail.com</td>
-  <td class=formal-name>-</td>
+  <td class=emails>mictty@protonmail.com, w.lukeyoo@gmail.com</td>
+  <td class=formal-name>Luke Yoo</td>
 </tr>
 
 <tr>
