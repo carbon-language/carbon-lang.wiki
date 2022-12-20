@@ -268,6 +268,14 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/v-bulle>v-bulle</a></td>
+  <td class=preferred-names>Vincent</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
+  <td class=emails>vbelliard@google.com</td>
+  <td class=formal-name>Vincent Belliard</td>
+</tr>
+
+<tr>
   <td class=github-id><a href=/visheshdembla>visheshdembla</a></td>
   <td class=preferred-names>Vishesh</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
