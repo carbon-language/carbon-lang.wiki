@@ -19,8 +19,11 @@ Note that explorer is not intended to become a complete implementation of carbon
 -   ✅ Alias system
 -   ❌ OO programming
     -   ❌ Inheritance ([#1881](https://github.com/carbon-language/carbon-lang/issues/1881))
+    -   ❌ Virtual methods
     -   ❌ Parameterized class methods w/ inheritance
     -   ❌ Destructors
+        -   ✅ Non-virtual destructors
+        -   ❌ Virtual destructors
     -   ✅ Methods
     -   ✅ Static functions / Class functions
 -   ❌ Generic programming
