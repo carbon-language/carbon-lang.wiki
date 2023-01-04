@@ -18,8 +18,10 @@ Note that explorer is not intended to become a complete implementation of carbon
         -  [#2097: don't require empty `()`](https://github.com/carbon-language/carbon-lang/issues/2097)
 -   ✅ Alias system
 -   ❌ OO programming
-    -   ❌ Inheritance ([#1881](https://github.com/carbon-language/carbon-lang/issues/1881))
+    -   ✅ Inheritance ([#1881](https://github.com/carbon-language/carbon-lang/issues/1881))
     -   ❌ Virtual methods
+        -   ✅ Simple virtual methods (`virtual`, `impl`)
+        -   ❌ Abstract methods, virtual override logic
     -   ❌ Parameterized class methods w/ inheritance
     -   ❌ Destructors
         -   ✅ Non-virtual destructors
