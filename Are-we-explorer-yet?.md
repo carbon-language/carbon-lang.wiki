@@ -58,7 +58,6 @@ Note that explorer is not intended to become a complete implementation of carbon
     -   ✅ String
     -   ❌ Floating point types ([#767](/carbon-language/carbon-lang/issues/767))
     -   ✅ Raw string literals
-        - Will need edits for proposal [#1360](https://github.com/carbon-language/carbon-lang/pull/1360)
 -   ❌ Code organization
     -   ❌ Mixins ([#2069](/carbon-language/carbon-lang/issues/2069))
     -   ❌ Imports and packages ([#742](https://github.com/carbon-language/carbon-lang/issues/742))
