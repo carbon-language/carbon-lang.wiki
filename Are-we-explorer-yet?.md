@@ -24,9 +24,9 @@ Note that explorer is not intended to become a complete implementation of carbon
         -   ❌ Abstract methods ([#2512](https://github.com/carbon-language/carbon-lang/issues/2512), `good first issue`)
         -   ❌ Full virtual override logic
     -   ❌ Parameterized class methods w/ inheritance
-    -   ❌ Destructors
+    -   ✅ Destructors
         -   ✅ Non-virtual destructors
-        -   ❌ Virtual destructors
+        -   ✅ Virtual destructors
     -   ✅ Methods
     -   ✅ Static functions / Class functions
 -   ❌ Generic programming
