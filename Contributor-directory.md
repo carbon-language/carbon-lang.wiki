@@ -69,7 +69,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
   <td class=github-id><a href=/celineausberlin>celineausberlin</a></td>
   <td class=preferred-names>Céline, Céline Dedaj</td>
   <td class=pronoun><a href=https://pronoun.is/she>she</a>, <a href=https://pronoun.is/they>they</a></td>
-  <td class=emails></td>
+  <td class=emails>celine@carbon-lang.dev</td>
   <td class=formal-name>Céline Dedaj</td>
 </tr>
 
