@@ -110,7 +110,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
   <td class=github-id><a href=/dhollman>dhollman</a></td>
   <td class=preferred-names>Daisy, Daisy Hollman</td>
   <td class=pronoun><a href=https://pronoun.is/she>she</a></td>
-  <td class=emails>dshollm@sandia.gov</td>
+  <td class=emails></td>
   <td class=formal-name>Dr. Daisy S. Hollman</td>
 </tr>
 
