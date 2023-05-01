@@ -82,6 +82,14 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/codereport>cjdb</a></td>
+  <td class=preferred-names>Christopher</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
+  <td class=emails>cjdb@carbon-lang.dev</td>
+  <td class=formal-name>Christopher Di Bella</td>
+</tr>
+
+<tr>
   <td class=github-id><a href=/codereport>codereport</a></td>
   <td class=preferred-names>Conor</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
