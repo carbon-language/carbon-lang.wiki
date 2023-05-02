@@ -220,6 +220,14 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/lexi-nadia>lexi-nadia</a></td>
+  <td class=preferred-names>Lexi</td>
+  <td class=pronoun><a href=https://pronoun.is/she>she</a></td>
+  <td class=emails>lexi@carbon-lang.dev</td>
+  <td class=formal-name>Lexi Bromfield</td>
+</tr>
+
+<tr>
   <td class=github-id><a href=/mattgodbolt>mattgodbolt</a></td>
   <td class=preferred-names>Matt, godbolt</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
