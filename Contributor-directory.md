@@ -42,6 +42,14 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/amrdeveloper>amrdeveloper</a></td>
+  <td class=preferred-names>Amr</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
+  <td class=emails>amr96@programmer.net</td>
+  <td class=formal-name>Amr Hesham</td>
+</tr>
+
+<tr>
   <td class=github-id><a href=/austern>austern</a></td>
   <td class=preferred-names>Matt</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
