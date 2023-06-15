@@ -90,7 +90,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/codereport>cjdb</a></td>
+  <td class=github-id><a href=/cjdb>cjdb</a></td>
   <td class=preferred-names>Christopher</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
   <td class=emails>cjdb@carbon-lang.dev</td>
