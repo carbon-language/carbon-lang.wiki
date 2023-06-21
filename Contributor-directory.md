@@ -29,7 +29,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 
 <tr>
   <td class=github-id>example_id</td>
-  <td class=discord-username>TODO</td>
+  <td class=discord-username>example_user</td>
   <td class=preferred-names>Liz, Elizabeth, Elizabeth Smith</td>
   <td class=pronoun><a href=https://pronoun.is/she>she</a>, <a href=https://pronoun.is/they>they</a></td>
   <td class=emails>ess@example.com</td>
