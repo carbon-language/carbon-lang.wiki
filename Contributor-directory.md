@@ -211,6 +211,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 
 <tr>
   <td class=jfbastien><a href=/jfbastien>jfbastien</a></td>
+  <td class=discord-username></td>
   <td class=preferred-names>JF</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
   <td class=emails>jfb@chromium.org</td>
