@@ -310,7 +310,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 
 <tr>
   <td class=github-id><a href=/pixep>pixep</a></td>
-  <td class=discord-username></td>
+  <td class=discord-username>adrien_l</td>
   <td class=preferred-names>Adrien</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
   <td class=emails>adrien.leravat@gmail.com</td>
