@@ -92,7 +92,7 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 
 <tr>
   <td class=github-id><a href=/chandlerc>chandlerc</a></td>
-  <td class=discord-username></td>
+  <td class=discord-username>chandlerc</td>
   <td class=preferred-names>Chandler, Chandler Carruth</td>
   <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
   <td class=emails>chandlerc@google.com, chandlerc@gmail.com</td>
