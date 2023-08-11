@@ -4,7 +4,7 @@ Note that explorer is not intended to become a complete implementation of carbon
 
 -   ❌ Structured programming
     -   ❌ [Compound assignment](https://github.com/carbon-language/carbon-lang/tree/trunk/docs/design#assignment-statements)
-    -   ❌ For loops ([#1592](https://github.com/carbon-language/carbon-lang/issues/1592))
+    -   ✅ For loops ([#1592](https://github.com/carbon-language/carbon-lang/issues/1592))
     -   ✅ Returned var
     -   ✅ Variable declarations
     -   ✅ Variable initialization tracking
