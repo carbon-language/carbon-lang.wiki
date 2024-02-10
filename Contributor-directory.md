@@ -118,6 +118,15 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/czapiga>czapiga</a></td>
+  <td class=discord-username>czapiga</td>
+  <td class=preferred-names>Szymon, Szymon Czapiga</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
+  <td class=emails>sz.czapiga@gmail.com</td>
+  <td class=formal-name>Szymon Czapiga</td>
+</tr>
+
+<tr>
   <td class=github-id><a href=/DarshalShetty>DarshalShetty</a></td>
   <td class=discord-username></td>
   <td class=preferred-names>Darshal</td>
