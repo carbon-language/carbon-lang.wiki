@@ -371,6 +371,15 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
   <td class=formal-name>Richard Smith</td>
 </tr>
 
+<tr>
+  <td class=github-id><a href=/CJ-Johnson>CJ-Johnson</a></td>
+  <td class=discord-username>cjj</td>
+  <td class=preferred-names>CJ</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
+  <td class=emails>me@cj-johnson.com</td>
+  <td class=formal-name>CJ Johnson</td>
+</tr>
+
 </table>
 
 See also [GitHub teams](https://github.com/orgs/carbon-language/teams).
