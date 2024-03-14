@@ -300,6 +300,15 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/nathany>nathany</a></td>
+  <td class=discord-username>nathany.com</td>
+  <td class=preferred-names>Nathan</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
+  <td class=emails>carbon@nathany.com</td>
+  <td class=formal-name>Nathan Youngman</td>
+</tr>
+
+<tr>
   <td class=github-id><a href=/noncombatant>noncombatant</a></td>
   <td class=discord-username></td>
   <td class=preferred-names>Chris</td>
