@@ -354,6 +354,15 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/ppaglilla>ppaglilla</a></td>
+  <td class=discord-username>ppaglilla</td>
+  <td class=preferred-names>Pablo, Paul</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
+  <td class=emails>ppaglilla@google.com, pablopaglilla16@gmail.com</td>
+  <td class=formal-name>Pablo Paglilla</td>
+</tr>
+
+<tr>
   <td class=github-id><a href=/v-bulle>v-bulle</a></td>
   <td class=discord-username></td>
   <td class=preferred-names>Vincent</td>
