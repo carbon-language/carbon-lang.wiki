@@ -64,6 +64,15 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
+  <td class=github-id><a href=/dwblaikie>dwblaikie</a></td>
+  <td class=discord-username>dblaikie</td>
+  <td class=preferred-names>Dave, Blaikie, David</td>
+  <td class=pronoun><a href=https://pronoun.is/he>he</a>, <a href=https://pronoun.is/they>they</a></td>
+  <td class=emails>dblaikie@gmail.com, blaikie@google.com</td>
+  <td class=formal-name>David Blaikie</td>
+</tr>
+
+<tr>
   <td class=github-id><a href=/brycelelbach>brycelelbach</a></td>
   <td class=discord-username></td>
   <td class=preferred-names>Bryce</td>
