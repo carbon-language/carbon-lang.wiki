@@ -246,15 +246,6 @@ NOTE: This table should be lexicographically sorted by GitHub ID.
 </tr>
 
 <tr>
-  <td class=github-id><a href=/jonmeow>jonmeow</a></td>
-  <td class=discord-username>jonmeow</td>
-  <td class=preferred-names>Jon, Jon Ross-Perkins</td>
-  <td class=pronoun><a href=https://pronoun.is/he>he</a></td>
-  <td class=emails>jperkins@google.com</td>
-  <td class=formal-name>Jonathan Ross-Perkins</td>
-</tr>
-
-<tr>
   <td class=github-id><a href=/josh11b>josh11b</a></td>
   <td class=discord-username></td>
   <td class=preferred-names>Josh, Josh Levenberg</td>
